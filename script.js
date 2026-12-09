@@ -49,5 +49,7 @@ function playGame(){
         const result = playRound(humanSelection, computerSelection);
         console.log(result);
     }
+console.log("Human Score:", humanScore);
+console.log("Computer Score:", computerScore);
 }
 console.log(playGame());
